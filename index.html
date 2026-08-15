@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>ソフトテニス大会カレンダー 2026年3月〜5月</title>
+<title>ソフトテニス大会カレンダー 2026年3月〜8月</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -124,6 +124,9 @@
   .event-tournament { background: #e3f2fd; border-left: 3px solid #1565c0; color: #0d47a1; }
   .event-city       { background: #e8f5e9; border-left: 3px solid #2e7d32; color: #1b5e20; }
   .event-deadline   { background: #ffebee; border-left: 3px solid #c62828; color: #b71c1c; }
+  .event-tag.ended { opacity: 0.5; filter: grayscale(0.75); }
+  .event-tag.ended::before { content: '✓ '; }
+  .day-cell.today { background: #fff9c4; box-shadow: inset 0 0 0 2px #fbc02d; }
 
   /* ===== Right: Detail Panel (Desktop) ===== */
   .detail-panel {
@@ -385,7 +388,7 @@
 <div class="top-bar">
   <div>
     <h1>ソフトテニス 大会カレンダー</h1>
-    <span class="subtitle">2026年3月〜5月 ／ 小田原市から車で約2時間圏内 ／ 社会人参加可</span>
+    <span class="subtitle">2026年3月〜8月 ／ 小田原市から車で約2時間圏内 ／ 社会人参加可</span>
   </div>
   <div class="legend">
     <div class="legend-item"><div class="legend-dot dot-prefecture"></div>県連盟主催</div>
@@ -410,8 +413,8 @@
         <div class="calendar-grid">
           <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
           <div class="day-cell"><div class="day-number">1</div></div>
-          <div class="day-cell today"><div class="day-number">2</div>
-            <span class="event-tag event-deadline" data-event="sagamihara-entry-start">申込開始: 相模原市民選手権</span>
+          <div class="day-cell"><div class="day-number">2</div>
+            <span class="event-tag ended event-deadline" data-event="sagamihara-entry-start">申込開始: 相模原市民選手権</span>
           </div>
           <div class="day-cell"><div class="day-number">3</div></div>
           <div class="day-cell"><div class="day-number">4</div></div>
@@ -419,13 +422,13 @@
           <div class="day-cell"><div class="day-number">6</div></div>
           <div class="day-cell"><div class="day-number">7</div></div>
           <div class="day-cell"><div class="day-number">8</div>
-            <span class="event-tag event-city" data-event="sagamihara-spring">相模原 春季大会</span>
+            <span class="event-tag ended event-city" data-event="sagamihara-spring">相模原 春季大会</span>
           </div>
           <div class="day-cell"><div class="day-number">9</div></div>
           <div class="day-cell"><div class="day-number">10</div></div>
           <div class="day-cell"><div class="day-number">11</div>
-            <span class="event-tag event-deadline" data-event="deadline-ken-spring">締切: 県春季大会</span>
-            <span class="event-tag event-deadline" data-event="deadline-kanto">締切: 関東選手権県予選</span>
+            <span class="event-tag ended event-deadline" data-event="deadline-ken-spring">締切: 県春季大会</span>
+            <span class="event-tag ended event-deadline" data-event="deadline-kanto">締切: 関東選手権県予選</span>
           </div>
           <div class="day-cell"><div class="day-number">12</div></div>
           <div class="day-cell"><div class="day-number">13</div></div>
@@ -463,35 +466,35 @@
           <div class="day-cell empty"></div>
           <div class="day-cell empty"></div>
           <div class="day-cell"><div class="day-number">1</div>
-            <span class="event-tag event-tournament" data-event="masters">スポーツマスターズ県予選</span>
+            <span class="event-tag ended event-tournament" data-event="masters">スポーツマスターズ県予選</span>
           </div>
           <div class="day-cell"><div class="day-number">2</div></div>
           <div class="day-cell"><div class="day-number">3</div></div>
           <div class="day-cell"><div class="day-number">4</div>
-            <span class="event-tag event-tournament" data-event="ken-spring">県春季大会 (1日目)</span>
+            <span class="event-tag ended event-tournament" data-event="ken-spring">県春季大会 (1日目)</span>
           </div>
           <div class="day-cell"><div class="day-number">5</div>
-            <span class="event-tag event-tournament" data-event="ken-spring">県春季大会 (2日目)</span>
+            <span class="event-tag ended event-tournament" data-event="ken-spring">県春季大会 (2日目)</span>
           </div>
           <div class="day-cell"><div class="day-number">6</div></div>
           <div class="day-cell"><div class="day-number">7</div></div>
           <div class="day-cell"><div class="day-number">8</div>
-            <span class="event-tag event-tournament" data-event="mixed">県ミックスダブルス</span>
-            <span class="event-tag event-deadline" data-event="deadline-senior-shakaijin">締切: シニア対抗 / 社会人県予選</span>
+            <span class="event-tag ended event-tournament" data-event="mixed">県ミックスダブルス</span>
+            <span class="event-tag ended event-deadline" data-event="deadline-senior-shakaijin">締切: シニア対抗 / 社会人県予選</span>
           </div>
           <div class="day-cell"><div class="day-number">9</div></div>
           <div class="day-cell"><div class="day-number">10</div></div>
           <div class="day-cell"><div class="day-number">11</div></div>
           <div class="day-cell"><div class="day-number">12</div>
-            <span class="event-tag event-tournament" data-event="kanto">関東選手権 県予選会</span>
+            <span class="event-tag ended event-tournament" data-event="kanto">関東選手権 県予選会</span>
           </div>
           <div class="day-cell"><div class="day-number">13</div></div>
           <div class="day-cell"><div class="day-number">14</div></div>
           <div class="day-cell"><div class="day-number">15</div>
-            <span class="event-tag event-deadline" data-event="deadline-jitsugyodan">締切: 全日本実業団県予選</span>
+            <span class="event-tag ended event-deadline" data-event="deadline-jitsugyodan">締切: 全日本実業団県予選</span>
           </div>
           <div class="day-cell"><div class="day-number">16</div>
-            <span class="event-tag event-deadline" data-event="deadline-sagamihara-shimin">締切: 相模原市民選手権</span>
+            <span class="event-tag ended event-deadline" data-event="deadline-sagamihara-shimin">締切: 相模原市民選手権</span>
           </div>
           <div class="day-cell"><div class="day-number">17</div></div>
           <div class="day-cell"><div class="day-number">18</div></div>
@@ -503,12 +506,12 @@
           <div class="day-cell"><div class="day-number">24</div></div>
           <div class="day-cell"><div class="day-number">25</div></div>
           <div class="day-cell"><div class="day-number">26</div>
-            <span class="event-tag event-city" data-event="sagamihara-shimin">相模原 市民選手権</span>
+            <span class="event-tag ended event-city" data-event="sagamihara-shimin">相模原 市民選手権</span>
           </div>
           <div class="day-cell"><div class="day-number">27</div></div>
           <div class="day-cell"><div class="day-number">28</div></div>
           <div class="day-cell"><div class="day-number">29</div><span class="holiday-label">昭和の日</span>
-            <span class="event-tag event-tournament" data-event="jitsugyodan">全日本実業団 県予選会</span>
+            <span class="event-tag ended event-tournament" data-event="jitsugyodan">全日本実業団 県予選会</span>
           </div>
           <div class="day-cell"><div class="day-number">30</div></div>
           <div class="day-cell empty"></div>
@@ -529,15 +532,152 @@
           <div class="day-cell"><div class="day-number">1</div></div>
           <div class="day-cell"><div class="day-number">2</div></div>
           <div class="day-cell" style="opacity:0.45"><div class="day-number">3</div>
-            <span class="event-tag event-city" data-event="sagamihara-shimin-reserve" style="font-size:0.55rem">予備: 相模原市民選手権</span>
+            <span class="event-tag ended event-city" data-event="sagamihara-shimin-reserve" style="font-size:0.55rem">予備: 相模原市民選手権</span>
           </div>
           <div class="day-cell" style="opacity:0.45"><div class="day-number">4</div><span class="holiday-label">みどりの日</span>
-            <span class="event-tag event-tournament" data-event="senior-taikou" style="font-size:0.55rem">参考: チーム対抗シニア</span>
+            <span class="event-tag ended event-tournament" data-event="senior-taikou" style="font-size:0.55rem">参考: チーム対抗シニア</span>
           </div>
           <div class="day-cell" style="opacity:0.45"><div class="day-number">5</div><span class="holiday-label">こどもの日</span></div>
           <div class="day-cell" style="opacity:0.45"><div class="day-number">6</div><span class="holiday-label">振替休日</span>
-            <span class="event-tag event-tournament" data-event="shakaijin-yosen" style="font-size:0.55rem">参考: 全日本社会人県予選</span>
+            <span class="event-tag ended event-tournament" data-event="shakaijin-yosen" style="font-size:0.55rem">参考: 全日本社会人県予選</span>
           </div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
+
+      <!-- ===== 6月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 6月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
+      <!-- ===== 7月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 7月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div><span class="holiday-label">海の日</span></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell"><div class="day-number">31</div></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
+      <!-- ===== 8月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 8月（本日時点）</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div><span class="holiday-label">山の日</span></div>
+          <div class="day-cell"><div class="day-number">12</div></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell today"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell"><div class="day-number">31</div></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
           <div class="day-cell empty"></div>
           <div class="day-cell empty"></div>
           <div class="day-cell empty"></div>
@@ -548,12 +688,14 @@
 
     <div class="bottom-notes">
       <strong>注意事項：</strong><br>
-      ・2026年3月2日時点の情報です。日程・会場は変更になる場合があります。<br>
+      ・2026年8月15日時点の情報です。日程・会場は変更になる場合があります。<br>
+      ・春季シーズン（3〜5月）の大会は全て終了しました（各予定に「✓終了」マーク）。<br>
+      ・夏〜秋（6月以降）の大会日程は現在更新準備中です。最新情報は各連盟・協会の公式サイトでご確認ください。<br>
       ・県連盟主催大会は連盟加盟クラブを通じた登録が必要です。<br>
       ・市大会は在住・在勤・在学等の条件がある場合があります。<br>
       ・各予定をタップ/クリックすると詳細・ソース情報が表示されます。
     </div>
-    <div class="bottom-source">情報取得日: 2026年3月2日</div>
+    <div class="bottom-source">情報取得日: 2026年8月15日</div>
   </div>
 
   <!-- Right: Detail Panel -->
@@ -576,6 +718,7 @@
 const events = {
   "sagamihara-spring": {
     type: "city",
+    ended: true,
     title: "相模原ソフトテニス春季大会",
     date: "2026年3月8日（日）",
     venue: "淵野辺公園テニス場",
@@ -593,6 +736,7 @@ const events = {
   },
   "sagamihara-entry-start": {
     type: "deadline",
+    ended: true,
     title: "相模原市民選手権大会（ソフトテニスの部）\n申込受付開始",
     date: "2026年3月1日（日）〜 4月16日（木）",
     relatedEvent: "相模原市民選手権大会 ソフトテニスの部（一般・シニア）",
@@ -608,6 +752,7 @@ const events = {
   },
   "deadline-ken-spring": {
     type: "deadline",
+    ended: true,
     title: "神奈川県春季大会\n申込締切",
     date: "締切: 2026年3月11日（水）",
     relatedEvent: "神奈川県春季大会",
@@ -622,6 +767,7 @@ const events = {
   },
   "deadline-kanto": {
     type: "deadline",
+    ended: true,
     title: "関東選手権大会 神奈川県予選会\n申込締切",
     date: "締切: 2026年3月11日（水）",
     relatedEvent: "関東選手権大会 神奈川県予選会",
@@ -636,6 +782,7 @@ const events = {
   },
   "masters": {
     type: "pref",
+    ended: true,
     title: "日本スポーツマスターズ\n神奈川県予選会",
     date: "2026年4月1日（水）",
     venue: "要確認",
@@ -650,6 +797,7 @@ const events = {
   },
   "ken-spring": {
     type: "pref",
+    ended: true,
     title: "神奈川県春季大会",
     date: "2026年4月4日（土）〜 4月5日（日）",
     venue: "横山公園（相模原市中央区）\n大津公園（横須賀市）\n富士見公園（川崎市）",
@@ -665,6 +813,7 @@ const events = {
   },
   "mixed": {
     type: "pref",
+    ended: true,
     title: "神奈川県ミックスダブルス大会",
     date: "2026年4月8日（水）",
     venue: "等々力テニスコート",
@@ -680,6 +829,7 @@ const events = {
   },
   "deadline-senior-shakaijin": {
     type: "deadline",
+    ended: true,
     title: "チーム対抗シニア / 全日本社会人選手権県予選\n申込締切",
     date: "締切: 2026年4月8日（水）",
     relatedEvent: "① 神奈川県チーム対抗シニア大会\n② 全日本社会人選手権大会 神奈川県予選会",
@@ -693,6 +843,7 @@ const events = {
   },
   "kanto": {
     type: "pref",
+    ended: true,
     title: "関東選手権大会\n神奈川県予選会",
     date: "2026年4月12日（日）",
     venue: "大津公園テニスコート",
@@ -708,6 +859,7 @@ const events = {
   },
   "deadline-jitsugyodan": {
     type: "deadline",
+    ended: true,
     title: "全日本実業団選手権大会 県予選\n申込締切",
     date: "締切: 2026年4月15日（水）",
     relatedEvent: "全日本実業団選手権大会 神奈川県予選会",
@@ -722,6 +874,7 @@ const events = {
   },
   "deadline-sagamihara-shimin": {
     type: "deadline",
+    ended: true,
     title: "相模原市民選手権大会\n申込締切",
     date: "締切: 2026年4月16日（木）",
     relatedEvent: "相模原市民選手権大会 ソフトテニスの部（一般・シニア）",
@@ -736,6 +889,7 @@ const events = {
   },
   "sagamihara-shimin": {
     type: "city",
+    ended: true,
     title: "相模原市民選手権大会\nソフトテニスの部（一般・シニア）",
     date: "2026年4月26日（日）",
     reserveDate: "予備日: 5月3日（日）",
@@ -753,6 +907,7 @@ const events = {
   },
   "jitsugyodan": {
     type: "pref",
+    ended: true,
     title: "全日本実業団選手権大会\n神奈川県予選会",
     date: "2026年4月29日（水祝・昭和の日）",
     venue: "入船公園テニスコート",
@@ -768,6 +923,7 @@ const events = {
   },
   "sagamihara-shimin-reserve": {
     type: "city",
+    ended: true,
     title: "相模原市民選手権大会（予備日）",
     date: "2026年5月3日（日）",
     venue: "淵野辺公園テニス場",
@@ -779,6 +935,7 @@ const events = {
   },
   "senior-taikou": {
     type: "pref",
+    ended: true,
     title: "神奈川県チーム対抗シニア大会",
     date: "2026年5月4日（月祝・みどりの日）",
     venue: "南毛利スポーツセンター",
@@ -794,6 +951,7 @@ const events = {
   },
   "shakaijin-yosen": {
     type: "pref",
+    ended: true,
     title: "全日本社会人選手権大会\n神奈川県予選会",
     date: "2026年5月6日（水祝・振替休日）",
     venue: "等々力テニスコート",
@@ -830,6 +988,7 @@ function openPanel(eventId) {
   const bl = data.type === 'pref' ? '県連盟主催大会' : data.type === 'city' ? '市区町村大会' : '申込締切情報';
   h += `<span class="detail-badge ${bc}">${bl}</span>`;
   h += `<div class="detail-title">${data.title.replace(/\n/g,'<br>')}</div>`;
+  if (data.ended) h += `<div style="background:#eceff1;color:#607d8b;font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:6px;margin-bottom:10px;display:inline-block">✓ この大会は終了しました</div>`;
 
   if (data.relatedEvent) h += sec('対象大会', `<strong>${data.relatedEvent.replace(/\n/g,'<br>')}</strong>`);
   if (data.relatedDate) h += sec('大会実施日', data.relatedDate);
