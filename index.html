@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>ソフトテニス大会カレンダー 2026年3月〜8月</title>
+<title>ソフトテニス大会カレンダー 2026年3月〜12月</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -36,6 +36,7 @@
   .dot-prefecture { background: #64b5f6; }
   .dot-city { background: #81c784; }
   .dot-deadline { background: #ef9a9a; }
+  .dot-manual { background: #b39ddb; }
 
   /* ===== Main Layout ===== */
   .main-layout {
@@ -123,6 +124,7 @@
   }
   .event-tournament { background: #e3f2fd; border-left: 3px solid #1565c0; color: #0d47a1; }
   .event-city       { background: #e8f5e9; border-left: 3px solid #2e7d32; color: #1b5e20; }
+  .event-manual    { background: #ede7f6; border-left: 3px solid #5e35b1; color: #311b92; }
   .event-deadline   { background: #ffebee; border-left: 3px solid #c62828; color: #b71c1c; }
   .event-tag.ended { opacity: 0.5; filter: grayscale(0.75); }
   .event-tag.ended::before { content: '✓ '; }
@@ -196,6 +198,7 @@
   .detail-badge.pref { background: #e3f2fd; color: #1565c0; }
   .detail-badge.city { background: #e8f5e9; color: #2e7d32; }
   .detail-badge.deadline-type { background: #ffebee; color: #c62828; }
+  .detail-badge.manual { background: #ede7f6; color: #5e35b1; }
 
   .detail-title {
     font-size: 1.05rem;
@@ -388,12 +391,13 @@
 <div class="top-bar">
   <div>
     <h1>ソフトテニス 大会カレンダー</h1>
-    <span class="subtitle">2026年3月〜8月 ／ 小田原市から車で約2時間圏内 ／ 社会人参加可</span>
+    <span class="subtitle">2026年3月〜12月 ／ 小田原市から車で約2時間圏内 ／ 社会人参加可</span>
   </div>
   <div class="legend">
     <div class="legend-item"><div class="legend-dot dot-prefecture"></div>県連盟主催</div>
     <div class="legend-item"><div class="legend-dot dot-city"></div>市区町村大会</div>
     <div class="legend-item"><div class="legend-dot dot-deadline"></div>申込締切</div>
+    <div class="legend-item"><div class="legend-dot dot-manual"></div>練習会</div>
   </div>
 </div>
 
@@ -636,7 +640,7 @@
 
       <!-- ===== 8月 ===== -->
       <div class="month-block">
-        <div class="month-header">2026年 8月（本日時点）</div>
+        <div class="month-header">2026年 8月</div>
         <div class="calendar-grid">
           <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
           <div class="day-cell empty"></div>
@@ -659,7 +663,7 @@
           <div class="day-cell"><div class="day-number">12</div></div>
           <div class="day-cell"><div class="day-number">13</div></div>
           <div class="day-cell"><div class="day-number">14</div></div>
-          <div class="day-cell today"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
           <div class="day-cell"><div class="day-number">16</div></div>
           <div class="day-cell"><div class="day-number">17</div></div>
           <div class="day-cell"><div class="day-number">18</div></div>
@@ -684,18 +688,200 @@
         </div>
       </div>
 
+
+      <!-- ===== 9月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 9月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div><span class="holiday-label">敬老の日</span></div>
+          <div class="day-cell"><div class="day-number">22</div><span class="holiday-label">国民の休日</span></div>
+          <div class="day-cell"><div class="day-number">23</div><span class="holiday-label">秋分の日</span></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
+      <!-- ===== 10月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 10月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div><span class="holiday-label">スポーツの日</span></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell"><div class="day-number">31</div></div>
+        </div>
+      </div>
+
+      <!-- ===== 11月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 11月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div><span class="holiday-label">文化の日</span></div>
+          <div class="day-cell"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div></div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div></div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div></div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div><span class="holiday-label">勤労感謝の日</span></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div></div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
+      <!-- ===== 12月 ===== -->
+      <div class="month-block">
+        <div class="month-header">2026年 12月</div>
+        <div class="calendar-grid">
+          <div class="day-header">日</div><div class="day-header">月</div><div class="day-header">火</div><div class="day-header">水</div><div class="day-header">木</div><div class="day-header">金</div><div class="day-header">土</div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell"><div class="day-number">1</div></div>
+          <div class="day-cell"><div class="day-number">2</div></div>
+          <div class="day-cell"><div class="day-number">3</div></div>
+          <div class="day-cell today"><div class="day-number">4</div></div>
+          <div class="day-cell"><div class="day-number">5</div>
+            <span class="event-tag event-manual" data-event="nakai-practice-1205">土曜練習会 13-17</span>
+          </div>
+          <div class="day-cell"><div class="day-number">6</div></div>
+          <div class="day-cell"><div class="day-number">7</div></div>
+          <div class="day-cell"><div class="day-number">8</div></div>
+          <div class="day-cell"><div class="day-number">9</div></div>
+          <div class="day-cell"><div class="day-number">10</div></div>
+          <div class="day-cell"><div class="day-number">11</div></div>
+          <div class="day-cell"><div class="day-number">12</div>
+            <span class="event-tag event-manual" data-event="nakai-practice-1212" style="opacity:0.55">練習無し</span>
+          </div>
+          <div class="day-cell"><div class="day-number">13</div></div>
+          <div class="day-cell"><div class="day-number">14</div></div>
+          <div class="day-cell"><div class="day-number">15</div></div>
+          <div class="day-cell"><div class="day-number">16</div></div>
+          <div class="day-cell"><div class="day-number">17</div></div>
+          <div class="day-cell"><div class="day-number">18</div></div>
+          <div class="day-cell"><div class="day-number">19</div>
+            <span class="event-tag event-manual" data-event="nakai-practice-1219">土曜練習会 13-17</span>
+          </div>
+          <div class="day-cell"><div class="day-number">20</div></div>
+          <div class="day-cell"><div class="day-number">21</div></div>
+          <div class="day-cell"><div class="day-number">22</div></div>
+          <div class="day-cell"><div class="day-number">23</div></div>
+          <div class="day-cell"><div class="day-number">24</div></div>
+          <div class="day-cell"><div class="day-number">25</div></div>
+          <div class="day-cell"><div class="day-number">26</div>
+            <span class="event-tag event-manual" data-event="nakai-practice-1226">土曜練習会 13-17</span>
+          </div>
+          <div class="day-cell"><div class="day-number">27</div></div>
+          <div class="day-cell"><div class="day-number">28</div></div>
+          <div class="day-cell"><div class="day-number">29</div></div>
+          <div class="day-cell"><div class="day-number">30</div></div>
+          <div class="day-cell"><div class="day-number">31</div></div>
+          <div class="day-cell empty"></div>
+          <div class="day-cell empty"></div>
+        </div>
+      </div>
+
     </div>
 
     <div class="bottom-notes">
       <strong>注意事項：</strong><br>
-      ・2026年8月15日時点の情報です。日程・会場は変更になる場合があります。<br>
-      ・春季シーズン（3〜5月）の大会は全て終了しました（各予定に「✓終了」マーク）。<br>
-      ・夏〜秋（6月以降）の大会日程は現在更新準備中です。最新情報は各連盟・協会の公式サイトでご確認ください。<br>
+      ・2026年12月4日時点の情報です。日程・会場は変更になる場合があります。<br>
+      ・3〜8月の大会は全て終了しました（各予定に「✓終了」マーク）。<br>
+      ・12月は中井コートでの土曜練習会を掲載しています（紫 ＝ 練習会・連絡）。<br>
+      ・大会（9月以降）の日程は各連盟・協会の公式サイトでご確認ください。<br>
       ・県連盟主催大会は連盟加盟クラブを通じた登録が必要です。<br>
       ・市大会は在住・在勤・在学等の条件がある場合があります。<br>
       ・各予定をタップ/クリックすると詳細・ソース情報が表示されます。
     </div>
-    <div class="bottom-source">情報取得日: 2026年8月15日</div>
+    <div class="bottom-source">情報取得日: 2026年12月4日</div>
   </div>
 
   <!-- Right: Detail Panel -->
@@ -964,6 +1150,46 @@ const events = {
     sources: [
       { label: "神奈川県ソフトテニス連盟 - 2026年度 大会要項・大会結果", url: "https://kanagawa-softtennis.jp/2026result/" }
     ]
+  },
+  "nakai-practice-1205": {
+    type: "manual",
+    title: "土曜練習会",
+    date: "2026年12月5日（土）",
+    time: "13:00〜17:00",
+    venue: "中井コート（Dコート）",
+    venueMap: "https://www.google.com/maps/search/?api=1&query=中井中央公園テニスコート",
+    category: "クラブ土曜練習会（会員・参加者向け）",
+    notes: "中井コート Dコートで実施。皆さんの参加をお願いします。（連絡: 北山）",
+    sources: []
+  },
+  "nakai-practice-1212": {
+    type: "manual",
+    title: "土曜練習会（お休み）",
+    date: "2026年12月12日（土）",
+    notes: "この日は練習はありません。（連絡: 北山）",
+    sources: []
+  },
+  "nakai-practice-1219": {
+    type: "manual",
+    title: "土曜練習会",
+    date: "2026年12月19日（土）",
+    time: "13:00〜17:00",
+    venue: "中井コート（Dコート）",
+    venueMap: "https://www.google.com/maps/search/?api=1&query=中井中央公園テニスコート",
+    category: "クラブ土曜練習会（会員・参加者向け）",
+    notes: "中井コート Dコートで実施。皆さんの参加をお願いします。（連絡: 北山）",
+    sources: []
+  },
+  "nakai-practice-1226": {
+    type: "manual",
+    title: "土曜練習会",
+    date: "2026年12月26日（土）",
+    time: "13:00〜17:00",
+    venue: "中井コート（Dコート）",
+    venueMap: "https://www.google.com/maps/search/?api=1&query=中井中央公園テニスコート",
+    category: "クラブ土曜練習会（会員・参加者向け）",
+    notes: "中井コート Dコートで実施。皆さんの参加をお願いします。（連絡: 北山）",
+    sources: []
   }
 };
 
@@ -984,8 +1210,8 @@ function openPanel(eventId) {
 
   // Build HTML
   let h = '<div class="detail-card">';
-  const bc = data.type === 'pref' ? 'pref' : data.type === 'city' ? 'city' : 'deadline-type';
-  const bl = data.type === 'pref' ? '県連盟主催大会' : data.type === 'city' ? '市区町村大会' : '申込締切情報';
+  const bc = data.type === 'pref' ? 'pref' : data.type === 'city' ? 'city' : data.type === 'manual' ? 'manual' : 'deadline-type';
+  const bl = data.type === 'pref' ? '県連盟主催大会' : data.type === 'city' ? '市区町村大会' : data.type === 'manual' ? '練習会・連絡' : '申込締切情報';
   h += `<span class="detail-badge ${bc}">${bl}</span>`;
   h += `<div class="detail-title">${data.title.replace(/\n/g,'<br>')}</div>`;
   if (data.ended) h += `<div style="background:#eceff1;color:#607d8b;font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:6px;margin-bottom:10px;display:inline-block">✓ この大会は終了しました</div>`;
@@ -994,6 +1220,7 @@ function openPanel(eventId) {
   if (data.relatedDate) h += sec('大会実施日', data.relatedDate);
 
   h += sec(data.type==='deadline'?'締切日':'開催日', data.date);
+  if (data.time) h += sec('時間', data.time);
   if (data.reserveDate) h += sec('予備日', data.reserveDate);
 
   if (data.venue) {
@@ -1009,12 +1236,15 @@ function openPanel(eventId) {
   if (data.contact) h += `<div class="detail-section"><div class="detail-section-label">問い合わせ先</div><div class="detail-section-value" style="white-space:pre-line">${data.contact}</div></div>`;
   if (data.notes) h += `<div class="detail-note">${data.notes}</div>`;
 
-  h += '<hr class="detail-divider">';
-  h += '<div class="detail-section"><div class="detail-section-label">情報ソース</div><ul class="source-list">';
-  (data.sources||[]).forEach(s => {
-    h += `<li><a href="${s.url}" target="_blank" rel="noopener">${s.label}</a><span class="source-label">${s.url}</span></li>`;
-  });
-  h += '</ul></div></div>';
+  if (data.sources && data.sources.length) {
+    h += '<hr class="detail-divider">';
+    h += '<div class="detail-section"><div class="detail-section-label">情報ソース</div><ul class="source-list">';
+    data.sources.forEach(s => {
+      h += `<li><a href="${s.url}" target="_blank" rel="noopener">${s.label}</a><span class="source-label">${s.url}</span></li>`;
+    });
+    h += '</ul></div>';
+  }
+  h += '</div>';
 
   panelBody.innerHTML = h;
   panelBody.scrollTop = 0;
